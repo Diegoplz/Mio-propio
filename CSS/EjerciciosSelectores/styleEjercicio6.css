@@ -1,0 +1,61 @@
+.tabla{
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.tabla td,th{
+    border: 2px solid #000;
+    padding: 10px;
+    text-align: left;
+    height: 50px;
+    text-align: center;
+}
+h1{
+    color:cadetblue
+}
+#para1{
+    color:red;
+}
+#para2{
+    color:orange
+}
+h2{
+    color:blue;
+}
+#para3{
+    color:lightcoral
+}
+#para4{
+    color:royalblue;
+}
+#para5{
+    color:purple;
+}
+caption{
+    color:blue;
+}
+.fila1{
+    color:yellow;
+}
+.fila2{
+    color: rgb(7, 111, 7);
+}
+.fila3{
+    color:red;
+}
+#para6{
+    color:rgb(166, 166, 16);
+}
+#para7{
+    color:rgb(166,166,16);
+}
+ol{
+    color:rgb(166,166,16);
+}
+#morado{
+    color:purple;
+}
+.subrayado{
+    color:rgb(20, 175, 20);
+    text-decoration: underline;
+}

@@ -1,0 +1,44 @@
+.tabla {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.tabla td{
+    border: 1px solid #000;
+    padding: 8px;
+    text-align: left;
+    height: 40px;
+}
+
+.id1{
+    background-color: white;
+}
+
+.id2{
+    color:#a31142;
+    background-color: #b7a689;
+}
+.id3{
+    color: rgb(17,12,13);
+    background-color: #d36e4a;
+}
+.id4{
+    color: rgb(35%,67%,89%);
+    background-color: #a2d8a9;
+}
+.id5{
+    color: purple;
+    background-color: #a2d8a9;
+}
+.id6{
+    color: rgb(234,255,64);
+    background-color:#d36e4a;
+}
+.id7{
+    color: #12e519;
+    background-color: yellow;
+}
+.id8{
+    color: green;
+    background-color: #bfaf8f;
+}

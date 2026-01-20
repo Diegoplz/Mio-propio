@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+    <style>
+        table,th, td{
+            border: 1px solid black;
+            padding: 10px
+        }
+        div.contenedores{
+            witdh:100%;
+            overflow:auto;
+        }
+        div.contenedores div{
+            float:left;
+            
+        }
+        
+
+
+            </style>     
+    <body>
+        <p>Realiza el siguiente formulario</p>
+        <table>
+            <tr>
+                <td>Nombre:</td>
+                <td><input type="text" id="nombre" name="nombre">
+                <label for="text">F.NAC.:</label>
+                <input type="text" id="fecha" name=""fecha>
+                <labe for="text">DNI:</labe><input type="text" id="dni" name="dni"></td>
+            
+            </tr>
+            <tr>
+                <td>Apellidos:</td>
+                <td><input type ="text" id="apellido" name="apellido" style="width:80%"></td>
+            </tr>
+            <tr>
+                <td>Calle y numero:</td>
+                <td><input type="text" id="direccion" name="direccion" style="width:80%"></td>
+            </tr>
+            <tr>
+                <td>Código Postal:</td>
+                <td><input type="text" id="codigo" name="codigo" style="width:10%">
+                <label for="text">Ciudad:</label>
+                <input type="text" id="ciudad" name="ciudad" style="width:70%"></td>
+            </tr>
+            <tr>
+                <td>Provincia:</td>
+                <td><input type="text" id="provincia" name="provincia">
+                <label for="text">Teléfono</label>
+                <input type="text" id="telefono" name="telefono" style="width:52%"></td>
+            </tr>
+            <tr>
+                <td>Opción:</td>
+                <td>
+                <select id="opcion" name="opcion">
+                    <option value=" opcion1">opcion1</option>
+                    <option value=" opcion2">opcion2</option>
+                    <option value=" opcion3">opcion3</option>
+                </select>
+                <label for="text">Escoja una opción</label>
+
+                </td>
+            </tr>
+            <tr>
+                <td>Comentario personal:</td>
+                <td><textarea name="comentario" style="width:90%;"></textarea></td>
+            </tr>
+            <tr>
+                <td><b>Pulse aquí</b></td>
+                <td><center><input type="button" value="Enviar datos">
+                            <input type="button" value="Borrar los datos" ></center></td>
+            </tr>
+        </table>
+        <br><br>
+        <p0><b>Ejerccio 2: Realiza el siguiente formulario</b></p>
+        <form style="padding: 10px">
+            <label for="text">NOMBRE:</label>
+            <input type="text" id="nombre" name="name"><br><br>
+            <label for="type">APELLIDO</label>
+            <input type="text" id="apellido" name="apellido"><br><br>
+            <label for="text">ESTADO CIVIL</label>
+            <select id="cars" name="cars">
+                <option value="volvo">...</option>
+                <option value="volvo">Soltero</option>
+                <option value="saab">Casado</option>
+                <option value="fiat">Viudo</option>
+                <option value="audi">Divorsiado</option>
+            </select><br><br>
+            <label for="text">IDIOMAS:</label><br>
+            <input type="checkbox" id="Castellano" name="castellano" value="Castellano">
+            <label for="castellano">Castellano</label><br>
+            <input type="checkbox" id="ingles" name="ingles" value="ingles">
+            <label for="ingles">Inglés</label><br>
+            <label for="text">PRFESION:</label><br>
+            <input type="radio" id="autonomo" name="profesion" value="autonomo">
+            <label for="autonomo">Autonomo</label><br>
+            <input type="radio" id="trabajador" name="profesion" value="trabajador">
+            <label for="trabajador">Trabajador por cuenta ajena</label><br>
+            <input type="radio" id="desempleo" name="profesion" value="desempleado">
+            <label for="desempleado">Desempleado</label><br><br>
+            <label for="text">Comentrios:</label><br>
+            <textarea name="comentarios" style="width:15%; height:50px;"></textarea><br>
+            <input type="submit" value="Enviar">
+            <input type="button" onclik="mostrarDatos()" value="Mostrar">
+        </form>
+        <br><br>
+        <form>
+        <p>Ejercicio 3. Realiza el siguiente formulario</p>
+        <h2>Formulario de alta</h2>
+        <hr>
+        <div class="contenedores">
+        <div>
+            <label for="text"><b>Nombre y</b></label><br><label for="text"><b>apellidos<sapn style="color:red">*</sapn></b></label>
+        </div>
+        <div >
+            <input type="text" id="apellidos" name="apellidos" required><br><caption>Nombre</caption><br>
+            <input type="text" id="apellidos" name="apellidos" required><br><caption>Primer apellido</caption><br>
+            <input type="text" id="apellidos" name="apellidos" required><br><caption>Segundo apellido</caption><br>
+        </div>
+        </div>
+        <hr>
+        <label for="text"><b>Email</b></label>
+        <input type="email" id="email" name="email" style="width: 30%;">
+        <br>
+        <hr>
+         <label for="text"><b>Telefono<sapn style="color:red">*</sapn></label>
+        <input type="text" id="tel" name="tel" required>   <input type="text" id="tel" name="tel" required> 
+        <hr>
+            
+         </form>   
+        
+        
+        
+
+        
+        
+        
+        
+    
+
+
+    </body>
+</html>
